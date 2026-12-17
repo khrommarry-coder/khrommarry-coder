@@ -18,7 +18,8 @@ With two doctoral degrees earned in China, peer-reviewed publications, and fluen
 * **[Behavioral & Audience Engagement Analytics](https://github.com)** — Statistical hypothesis testing and predictive modeling on large-scale media data.
 * **[Predictor Selection in Complex Datasets](https://github.com)** — Comparative benchmark of 11 dimensionality reduction and feature selection techniques.
 * **[Dynamic Trend Forecasting](https://github.com)** — Time-series decomposition and forecasting using MA, EMA, DEMA, and TEMA models.
-* **[Mobile App Conversion & Behavioral Funnel Analytics](https://github.com)** — End-to-end user journey analysis, statistical hypothesis testing (χ², Wilson CI), time-to-convert modeling, and event log anomaly detection.
+* **[Mobile App Conversion & Behavioral Funnel Analytics](https://github.com/khrommarry-coder/mobile-app-funnel-behavioral-analytics)** — End-to-end user journey analysis, statistical hypothesis testing (χ², Wilson CI), time-to-convert modeling, and event log anomaly detection.
+
 
 
 ---
