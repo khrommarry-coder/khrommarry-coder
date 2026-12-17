@@ -34,4 +34,4 @@ With two doctoral degrees earned in China, peer-reviewed publications, and fluen
 ### 📫 Let's Connect
 * Open to remote roles and consulting in **Data/Research Analytics, UX Research, HealthTech/EdTech, Academic Consulting, and AI Training**.
 * 📧 Email: khrommarry@gmail.com
-* 💼 LinkedIn: 
+* 💼 LinkedIn: https://www.linkedin.com/in/maria-khromulyak-351b4a454/
